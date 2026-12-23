@@ -87,6 +87,7 @@ Supported items:
 - Fish barrel
 - Gem bag
 - Herb sack
+- Heavy bonesack
 - Log basket
 - Seed box
 - Coal bag

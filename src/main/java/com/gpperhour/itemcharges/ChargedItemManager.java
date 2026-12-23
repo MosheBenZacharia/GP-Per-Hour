@@ -43,6 +43,7 @@ import com.gpperhour.itemcharges.items.U_GemPouch;
 import com.gpperhour.itemcharges.items.U_GemSatchel;
 import com.gpperhour.itemcharges.items.U_GemSack;
 import com.gpperhour.itemcharges.items.U_GemTote;
+import com.gpperhour.itemcharges.items.U_HeavyBonesack;
 import com.gpperhour.itemcharges.items.U_HerbSack;
 import com.gpperhour.itemcharges.items.U_LogBasket;
 import com.gpperhour.itemcharges.items.U_SeedBox;
@@ -120,6 +121,7 @@ public class ChargedItemManager {
             new U_GemSack(client, client_thread, configs, items, chat_messages, notifier, gson, executorService),
             new U_CoalBag(client, client_thread, configs, items, chat_messages, notifier, gson, executorService),
 			new U_HerbSack(client, client_thread, configs, items, chat_messages, notifier, gson, executorService),
+			new U_HeavyBonesack(client, client_thread, configs, items, chat_messages, notifier, gson, executorService),
 			new U_SeedBox(client, client_thread, configs, items, chat_messages, notifier, gson, executorService),
 		};
 	}

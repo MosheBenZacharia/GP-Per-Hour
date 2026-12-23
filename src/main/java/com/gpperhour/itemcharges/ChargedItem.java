@@ -260,7 +260,7 @@ public class ChargedItem {
 	}
 
 	//avoid GC
-	private final Map<Integer, Integer> differenceMap = new HashMap<>();
+	protected final Map<Integer, Integer> differenceMap = new HashMap<>();
 
 	public void onItemContainersChanged(final ItemContainerChanged event) {
 

@@ -99,7 +99,7 @@ Tracks contents of container items (herb sack, fish barrel, etc.) and utility it
 
 **Trigger types** (`triggers/`): `TriggerAnimation`, `TriggerChatMessage`, `TriggerGraphic`, `TriggerHitsplat`, `TriggerItem`, `TriggerItemContainer`, `TriggerItemDespawn`, `TriggerMenuOption`, `TriggerReset`, `TriggerWidget`, `TriggerXPDrop`. Each uses a builder/fluent pattern.
 
-**Supported items** (`items/`): `U_FishBarrel`, `U_LogBasket`, `U_HerbSack`, `U_CoalBag`, `U_GemBag`, `U_SeedBox`, `U_BloodEssence`, `U_AshSanctifier`, `U_BottomlessCompostBucket`, `S_KharedstMemoirs`.
+**Supported items** (`items/`): `U_FishBarrel`, `U_LogBasket`, `U_HerbSack`, `U_HeavyBonesack`, `U_CoalBag`, `U_GemBag`, `U_SeedBox`, `U_BloodEssence`, `U_AshSanctifier`, `U_BottomlessCompostBucket`, `S_KharedstMemoirs`.
 
 ### Reward Chest Support
 
