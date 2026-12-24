@@ -48,6 +48,7 @@ public interface GPPerHourConfig extends Config
 	String gem_tote = "gem_tote";
 	String gem_sack = "gem_sack";
 	String herb_sack = "herb_sack";
+	String heavy_bonesack = "heavy_bonesack";
     String seed_box = "seed_box";
     String coal_bag = "coal_bag";
 	String sessionKey = "session_stats_";

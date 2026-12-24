@@ -37,6 +37,7 @@ public enum ChargesItem {
 	GEM_TOTE,
 	GEM_SACK,
 	HERB_SACK,
+	HEAVY_BONESACK,
 	SEED_BOX,
     COAL_BAG
 }
