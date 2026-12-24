@@ -880,6 +880,15 @@ public class GPPerHourPlugin extends Plugin
 
 		if (inventoryWidget == null || inventoryWidget.getCanvasLocation().getX() < 0 || inventoryWidget.isHidden())
 		{
+			//Shared by interfaces that replace the inventory, like the deposit box but also the rune pouch
+			Widget sharedInventory = client.getWidget(InterfaceID.InvoverlayNoops.ITEMS);
+			if (sharedInventory != null && !sharedInventory.isHidden())
+			{
+				inventoryWidget = sharedInventory;
+				Widget depositBox = client.getWidget(InterfaceID.BankDepositbox.UNIVERSE);
+				return depositBox != null && !depositBox.isHidden();
+			}
+
 			Widget [] altInventoryWidgets = new Widget[]
 			{
 				//Group Ironman Bank
@@ -896,8 +905,6 @@ public class GPPerHourPlugin extends Plugin
 				client.getWidget(InterfaceID.BANKSIDE, 5),
 				//Bank with rune pouch open
 				client.getWidget(InterfaceID.BANKSIDE, 19),
-				//Deposit box open
-				client.getWidget(907, 0),
 				//COX storage open
 				client.getWidget(InterfaceID.RAIDS_STORAGE_SIDE, 1)
 			};
