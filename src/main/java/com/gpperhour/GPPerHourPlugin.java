@@ -116,10 +116,10 @@ import net.runelite.client.util.Text;
 @Slf4j
 public class GPPerHourPlugin extends Plugin
 {
-	private static final String plugin_version = "1.22";
+	private static final String plugin_version = "1.23";
 	private static final String plugin_message = "" +
 		"GP Per Hour " + plugin_version + ":<br>" +
-				"* Fix lag with long sessions, value camphor, ironwood and rosewood seedlings, and group doses of Sailing potions and barbarian mixes.";
+				"* Track bones stored in the heavy bonesack, and fix trips resetting when opening the rune pouch.";
 	static final int COINS = ItemID.COINS;
 	// reclaim fees are paid from the bank or Death's coffer, so they never show up in the inventory
 	private static final Pattern DEATH_FEE_PATTERN = Pattern.compile("Payment has been taken from your [^:]+: ([\\d,]+) x Coins");

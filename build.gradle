@@ -28,7 +28,7 @@ dependencies {
 }
 
 group = 'com.gpperhour'
-version = '1.22'
+version = '1.23'
 
 tasks.withType(JavaCompile).configureEach {
 	options.encoding = 'UTF-8'
